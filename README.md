@@ -2,6 +2,8 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=6e56cf&height=200&section=header&text=Abish%20Kulkarni&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=CS%20Specialist%20%40%20UofT%20%C2%B7%20Toronto&descAlignY=58&descSize=18" width="100%"/>
 
+<img src="assets/me.gif" alt="Hand-drawn animated portrait of Abish" width="220"/>
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abish-kulkarni-83b666231/)
 [![Email](https://img.shields.io/badge/Email-Say_Hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abishkulkarni@gmail.com)
 [![itch.io](https://img.shields.io/badge/itch.io-Play_My_Games-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white)](https://abush27.itch.io)
