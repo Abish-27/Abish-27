@@ -11,7 +11,7 @@
 
 [abishkulkarni@gmail.com](mailto:abishkulkarni@gmail.com) · [LinkedIn](https://www.linkedin.com/in/abish-kulkarni-83b666231/)
 
-<a href="https://www.abishkulkarni.com/"><img src="assets/train.png" alt="" height="32" align="absmiddle"></a>&nbsp; **[Portfolio](https://www.abishkulkarni.com/)**
+<h3><a href="https://www.abishkulkarni.com/"><img src="assets/train.png" alt="" height="44" align="absmiddle"></a>&nbsp; <a href="https://www.abishkulkarni.com/">Portfolio</a></h3>
 
 <br clear="right"/>
 
@@ -20,19 +20,19 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/kikotc/pe-watchtower">PE Watchtower</a></h3>
+<h3><a href="https://github.com/kikotc/pe-watchtower"><img src="assets/watchtower.png" alt="" height="52" align="absmiddle"></a>&nbsp; <a href="https://github.com/kikotc/pe-watchtower">PE Watchtower</a></h3>
 <sub><code>Python · Flask · PostgreSQL · MLH hackathon</code></sub>
 <p>Self-healing monitoring with SLO burn-rate alerts and chaos testing.</p>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/Abish-27/Crystal-esp32">Crystal ESP32</a></h3>
+<h3><a href="https://github.com/Abish-27/Crystal-esp32"><img src="assets/console.png" alt="" height="52" align="absmiddle"></a>&nbsp; <a href="https://github.com/Abish-27/Crystal-esp32">Crystal ESP32</a></h3>
 <sub><code>C · ESP32-C3 · Hack the North</code></sub>
 <p>Pokémon Crystal on a conference badge, with saves and game-reactive LEDs.</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/Abish-27/Banger-Generator">Banger Generator</a></h3>
+<h3><a href="https://github.com/Abish-27/Banger-Generator"><img src="assets/drums.png" alt="" height="52" align="absmiddle"></a>&nbsp; <a href="https://github.com/Abish-27/Banger-Generator">Banger Generator</a></h3>
 <sub><code>C · fork() + pipes · raw MIDI</code></sub>
 <p>Three processes write drums, guitar and piano tracks from scratch.</p>
 </td>
