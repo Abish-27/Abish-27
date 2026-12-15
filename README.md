@@ -22,3 +22,11 @@
 - **[Lunch Brake](https://github.com/Abish-27/Lunch-Brake)**: a ~4,000-line MIPS Assembly puzzle game with cascading gravity, combos and a persistent leaderboard.
 - **[Shade Web](https://github.com/Abish-27/Shade-web)**: a browser-based virtual assistant that handles calculations, definitions, music and web scraping.
 - **[Stock Decision Trees](https://github.com/Abish-27/Stock-Decision-Trees)**: an interpretable decision-tree classifier that turns historical stock data into buy/hold calls.
+
+## Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abish-27/Abish-27/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abish-27/Abish-27/output/github-snake.svg">
+  <img alt="Snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/Abish-27/Abish-27/output/github-snake.svg">
+</picture>
