@@ -11,17 +11,50 @@
 
 [abishkulkarni@gmail.com](mailto:abishkulkarni@gmail.com) · [LinkedIn](https://www.linkedin.com/in/abish-kulkarni-83b666231/)
 
+<a href="https://www.abishkulkarni.com/"><img src="assets/train.png" alt="" height="32" align="absmiddle"></a>&nbsp; **[Portfolio](https://www.abishkulkarni.com/)**
+
 <br clear="right"/>
 
 ## Featured projects
 
-- **[PE Watchtower](https://github.com/kikotc/pe-watchtower)**: a self-healing monitoring and incident-response platform with SLO burn-rate alerts and chaos testing, built at the MLH Production Engineering Hackathon.
-- **[Subway Portfolio](https://github.com/Abish-27/subway-portfolio)**: my personal site, laid out as a subway transit map where every station is a project.
-- **[Crystal ESP32](https://github.com/Abish-27/Crystal-esp32)**: Pokémon Crystal running on the Hack the North ESP32-C3 badge, with DMA-driven LCD, persistent saves and game-reactive RGB LEDs.
-- **[Banger Generator](https://github.com/Abish-27/Banger-Generator)**: a pure-C music generator that forks three processes to write drum, guitar and piano MIDI tracks from scratch.
-- **[Lunch Brake](https://github.com/Abish-27/Lunch-Brake)**: a ~4,000-line MIPS Assembly puzzle game with cascading gravity, combos and a persistent leaderboard.
-- **[Shade Web](https://github.com/Abish-27/Shade-web)**: a browser-based virtual assistant that handles calculations, definitions, music and web scraping.
-- **[Stock Decision Trees](https://github.com/Abish-27/Stock-Decision-Trees)**: an interpretable decision-tree classifier that turns historical stock data into buy/hold calls.
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/kikotc/pe-watchtower">PE Watchtower</a></h3>
+<sub><code>Python · Flask · PostgreSQL · MLH hackathon</code></sub>
+<p>Self-healing monitoring with SLO burn-rate alerts and chaos testing.</p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Abish-27/Crystal-esp32">Crystal ESP32</a></h3>
+<sub><code>C · ESP32-C3 · Hack the North</code></sub>
+<p>Pokémon Crystal on a conference badge, with saves and game-reactive LEDs.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Abish-27/Banger-Generator">Banger Generator</a></h3>
+<sub><code>C · fork() + pipes · raw MIDI</code></sub>
+<p>Three processes write drums, guitar and piano tracks from scratch.</p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Abish-27/Lunch-Brake">Lunch Brake</a></h3>
+<sub><code>MIPS Assembly · CSC258</code></sub>
+<p>A ~4,000-line puzzle game with gravity, combos and a leaderboard.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Abish-27/Shade-web">Shade Web</a></h3>
+<sub><code>JavaScript</code></sub>
+<p>A browser assistant for calculations, definitions, music and scraping.</p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Abish-27/Stock-Decision-Trees">Stock Decision Trees</a></h3>
+<sub><code>Python · scikit-learn</code></sub>
+<p>Interpretable decision trees that turn stock history into buy/hold calls.</p>
+</td>
+</tr>
+</table>
 
 ## Activity
 
