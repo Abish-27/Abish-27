@@ -44,9 +44,9 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/Abish-27/Shade-web">Shade Web</a></h3>
-<sub><code>JavaScript</code></sub>
-<p>A browser assistant for calculations, definitions, music and scraping.</p>
+<h3><a href="https://github.com/ruyot/neuro-north">Neuro North</a></h3>
+<sub><code>Python · EEG · GPT-2 · Hack the North</code></sub>
+<p>Type by looking: an EEG brain-signal speller with GPT-2 word prediction.</p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Abish-27/Stock-Decision-Trees">Stock Decision Trees</a></h3>
